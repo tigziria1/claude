@@ -8,7 +8,7 @@
  * et sert seulement à indiquer à Web3Forms à quelle adresse envoyer les messages.
  * Tant qu'elle est vide, les formulaires affichent un message invitant à appeler.
  */
-var WEB3FORMS_ACCESS_KEY = '';
+var WEB3FORMS_ACCESS_KEY = '56ea4bab-f784-48ae-bf4a-87f4b715c0ce';
 
 (function () {
   'use strict';
