@@ -40,7 +40,7 @@ Le site est statique : les 3 formulaires (fenêtre « Choisir cette offre », au
 - `<title>` et meta description centrés sur « agence web à Caen ».
 - Données structurées JSON-LD `ProfessionalService` : nom, adresse, téléphone, zone desservie (les communes de la section Zone d'intervention), URL.
 - Balises Open Graph, favicon (carré jaune avec « TS »), `sitemap.xml`, `robots.txt`.
-- Domaine prévu : `https://tsimpact.fr` [À CONFIRMER].
+- Domaine : `https://tsimpact.fr` (confirmé, acheté chez OVHcloud).
 
 ## Qualité
 
