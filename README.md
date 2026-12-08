@@ -15,7 +15,8 @@ La page 404 ne s'affiche correctement qu'une fois le site en ligne (c'est normal
 
 | Fichier | Rôle |
 |---|---|
-| `index.html` | Page d'accueil (la maquette) |
+| `index.html` | Page d'accueil (la maquette + bloc « Conseils ») |
+| `articles/` | La liste des articles et les 6 articles |
 | `mentions-legales.html`, `confidentialite.html` | Pages légales |
 | `404.html` | Page affichée quand une adresse n'existe pas |
 | `styles.css` | Toute la mise en forme (couleur principale : `--accent: #FFC727`) |
@@ -24,6 +25,18 @@ La page 404 ne s'affiche correctement qu'une fois le site en ligne (c'est normal
 | `_headers` | Règles de sécurité appliquées par Cloudflare |
 | `sitemap.xml`, `robots.txt` | Pour Google |
 | `favicon.*`, `apple-touch-icon.png`, `og-image.png` | Icônes et image de partage |
+
+## Articles
+
+Les textes des articles sont dans `outils/articles/` (un fichier par article) et la liste des articles
+(titres, descriptions, catégories) est en haut de `outils/generer-articles.py`.
+Après une modification, lancer depuis le dossier du projet :
+
+```
+python3 outils/generer-articles.py
+```
+
+Le programme refait les pages de `site/articles/`, le bloc « Conseils » de l'accueil et `site/sitemap.xml`.
 
 ## Activer les formulaires
 
