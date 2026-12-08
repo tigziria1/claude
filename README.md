@@ -37,6 +37,6 @@ Tant que la clé est vide, les formulaires affichent : « Le formulaire n'est pa
 
 ## Informations encore à compléter
 
-- Mentions légales : statut juridique, SIRET, directeur de la publication, téléphone de Cloudflare (à vérifier).
-- Confidentialité : durée de conservation des données, garanties des transferts hors Union européenne.
-- Domaine `https://tsimpact.fr` à confirmer (il figure dans `index.html`, `sitemap.xml`, `robots.txt` et les pages légales).
+- Mentions légales : téléphone de Cloudflare (à vérifier) ; remplacer le SIREN par le SIRET définitif dès réception.
+- Confidentialité : garanties des transferts hors Union européenne.
+- Domaine `https://tsimpact.fr` pas encore acheté (il figure dans `index.html`, `sitemap.xml`, `robots.txt` et les pages légales).
