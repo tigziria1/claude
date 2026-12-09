@@ -633,3 +633,14 @@ svg { flex-shrink: 0; }
 .a-lire-aussi { background: var(--gris-fond); }
 .a-lire-aussi__titre { font-size: clamp(26px, 2.6vw, 32px); font-weight: 800; }
 .cta-article .btn { text-align: center; }
+
+/* =========================================================
+   Pages services
+   ========================================================= */
+.page-titre .page-titre__prix { font-family: var(--titres); font-size: 20px; font-weight: 800; color: var(--accent); }
+.page-titre .boutons { margin-top: 8px; }
+.pied__services { flex-direction: column; gap: 10px; }
+.form-mention a { color: inherit; }
+.offre__lien { font-size: 15px; font-weight: 600; color: var(--marine); text-underline-offset: 3px; }
+.offre__lien:hover { color: var(--texte-corps); }
+.pilier__lien { color: inherit; text-underline-offset: 3px; }

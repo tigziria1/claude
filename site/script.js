@@ -21,85 +21,95 @@ var WEB3FORMS_ACCESS_KEY = '56ea4bab-f784-48ae-bf4a-87f4b715c0ce';
      Fenêtre « Choisir cette offre »
      --------------------------------------------------------- */
   var modal = document.getElementById('modal');
-  var etatForm = modal.querySelector('[data-etat="formulaire"]');
-  var etatMerci = modal.querySelector('[data-etat="envoye"]');
-  var champOffre = modal.querySelector('.js-offre-champ');
-  var dernierBouton = null;
+  var etatForm = null;
+  var etatMerci = null;
 
-  function ouvrir(offre, bouton) {
-    dernierBouton = bouton;
-    document.querySelectorAll('.js-offre').forEach(function (el) { el.textContent = offre; });
-    champOffre.value = offre;
-    etatForm.hidden = false;
-    etatMerci.hidden = true;
-    effacerErreur(etatForm.querySelector('form'));
-    modal.setAttribute('aria-labelledby', 'modal-titre');
-    document.body.classList.add('modal-ouverte');
-
-    if (typeof modal.showModal === 'function') {
-      modal.showModal();
-    } else {
-      modal.setAttribute('open', '');
-    }
-    var champ = modal.querySelector('input:not([type="hidden"]):not(.piege)');
-    if (champ) champ.focus();
+  // La fenêtre n'existe que sur la page d'accueil.
+  if (modal) {
+    etatForm = modal.querySelector('[data-etat="formulaire"]');
+    etatMerci = modal.querySelector('[data-etat="envoye"]');
+    initialiserFenetre();
   }
 
-  function fermer() {
-    if (!modal.open) return;
-    if (typeof modal.close === 'function') {
-      modal.close();
-    } else {
-      modal.removeAttribute('open');
-      apresFermeture();
+  function initialiserFenetre() {
+    var champOffre = modal.querySelector('.js-offre-champ');
+    var dernierBouton = null;
+
+    function ouvrir(offre, bouton) {
+      dernierBouton = bouton;
+      document.querySelectorAll('.js-offre').forEach(function (el) { el.textContent = offre; });
+      champOffre.value = offre;
+      etatForm.hidden = false;
+      etatMerci.hidden = true;
+      effacerErreur(etatForm.querySelector('form'));
+      modal.setAttribute('aria-labelledby', 'modal-titre');
+      document.body.classList.add('modal-ouverte');
+
+      if (typeof modal.showModal === 'function') {
+        modal.showModal();
+      } else {
+        modal.setAttribute('open', '');
+      }
+      var champ = modal.querySelector('input:not([type="hidden"]):not(.piege)');
+      if (champ) champ.focus();
     }
-  }
 
-  function apresFermeture() {
-    document.body.classList.remove('modal-ouverte');
-    if (dernierBouton) dernierBouton.focus();
-  }
-
-  // Événement natif « close » : déclenché par fermer() et par la touche Échap.
-  modal.addEventListener('close', apresFermeture);
-
-  document.querySelectorAll('[data-offre]').forEach(function (b) {
-    b.addEventListener('click', function () { ouvrir(b.getAttribute('data-offre'), b); });
-  });
-  modal.querySelectorAll('[data-action="fermer"]').forEach(function (b) {
-    b.addEventListener('click', fermer);
-  });
-  // Clic sur le fond sombre (en dehors de la boîte blanche).
-  modal.addEventListener('click', function (e) {
-    if (e.target === modal) fermer();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (!modal.open) return;
-    // Touche Échap (filet de sécurité pour les navigateurs sans showModal).
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      fermer();
-      return;
-    }
-    // Touche Tab : le focus tourne en boucle à l'intérieur de la fenêtre.
-    if (e.key === 'Tab') {
-      var focusables = Array.prototype.filter.call(
-        modal.querySelectorAll('button, input:not([type="hidden"]):not(.piege), textarea, a[href]'),
-        function (el) { return !el.disabled && el.offsetParent !== null; }
-      );
-      if (!focusables.length) return;
-      var premier = focusables[0];
-      var dernier = focusables[focusables.length - 1];
-      var actif = document.activeElement;
-      if (e.shiftKey && (actif === premier || !modal.contains(actif))) {
-        e.preventDefault();
-        dernier.focus();
-      } else if (!e.shiftKey && (actif === dernier || !modal.contains(actif))) {
-        e.preventDefault();
-        premier.focus();
+    function fermer() {
+      if (!modal.open) return;
+      if (typeof modal.close === 'function') {
+        modal.close();
+      } else {
+        modal.removeAttribute('open');
+        apresFermeture();
       }
     }
-  });
+
+    function apresFermeture() {
+      document.body.classList.remove('modal-ouverte');
+      if (dernierBouton) dernierBouton.focus();
+    }
+
+    // Événement natif « close » : déclenché par fermer() et par la touche Échap.
+    modal.addEventListener('close', apresFermeture);
+
+    document.querySelectorAll('[data-offre]').forEach(function (b) {
+      b.addEventListener('click', function () { ouvrir(b.getAttribute('data-offre'), b); });
+    });
+    modal.querySelectorAll('[data-action="fermer"]').forEach(function (b) {
+      b.addEventListener('click', fermer);
+    });
+    // Clic sur le fond sombre (en dehors de la boîte blanche).
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) fermer();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (!modal.open) return;
+      // Touche Échap (filet de sécurité pour les navigateurs sans showModal).
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        fermer();
+        return;
+      }
+      // Touche Tab : le focus tourne en boucle à l'intérieur de la fenêtre.
+      if (e.key === 'Tab') {
+        var focusables = Array.prototype.filter.call(
+          modal.querySelectorAll('button, input:not([type="hidden"]):not(.piege), textarea, a[href]'),
+          function (el) { return !el.disabled && el.offsetParent !== null; }
+        );
+        if (!focusables.length) return;
+        var premier = focusables[0];
+        var dernier = focusables[focusables.length - 1];
+        var actif = document.activeElement;
+        if (e.shiftKey && (actif === premier || !modal.contains(actif))) {
+          e.preventDefault();
+          dernier.focus();
+        } else if (!e.shiftKey && (actif === dernier || !modal.contains(actif))) {
+          e.preventDefault();
+          premier.focus();
+        }
+      }
+    });
+  }
 
   /* ---------------------------------------------------------
      Envoi des formulaires (Web3Forms)

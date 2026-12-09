@@ -17,6 +17,7 @@ La page 404 ne s'affiche correctement qu'une fois le site en ligne (c'est normal
 |---|---|
 | `index.html` | Page d'accueil (la maquette + bloc « Conseils ») |
 | `articles/` | La liste des articles et les 6 articles |
+| `services/` | Les 4 pages services (site, fiche Google, réseaux sociaux, Google Ads), chacune avec son formulaire de devis |
 | `mentions-legales.html`, `confidentialite.html` | Pages légales |
 | `404.html` | Page affichée quand une adresse n'existe pas |
 | `styles.css` | Toute la mise en forme (couleur principale : `--accent: #FFC727`) |
@@ -30,13 +31,15 @@ La page 404 ne s'affiche correctement qu'une fois le site en ligne (c'est normal
 
 Les textes des articles sont dans `outils/articles/` (un fichier par article) et la liste des articles
 (titres, descriptions, catégories) est en haut de `outils/generer-articles.py`.
+Les textes des pages services sont dans `outils/services/`, et leurs titres, prix et questions
+fréquentes dans la liste `SERVICES` du même programme.
 Après une modification, lancer depuis le dossier du projet :
 
 ```
 python3 outils/generer-articles.py
 ```
 
-Le programme refait les pages de `site/articles/`, le bloc « Conseils » de l'accueil et `site/sitemap.xml`.
+Le programme refait les pages de `site/articles/` et de `site/services/`, le bloc « Conseils » de l'accueil et `site/sitemap.xml`.
 
 ## Activer les formulaires
 
