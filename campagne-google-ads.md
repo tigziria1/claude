@@ -95,7 +95,7 @@ canva
 ```
 Agence web à Caen
 Création site internet Caen
-Site vitrine dès 499 € TTC
+Site vitrine dès 299 € TTC
 Rendez-vous chez vous à Caen
 Votre site vous appartient
 Payé une fois, sans abonnement
@@ -115,7 +115,7 @@ Artisans, commerces et TPE
 **Descriptions** :
 
 ```
-Site vitrine pour artisans, commerçants et TPE de Caen. Dès 499 € TTC, payé une fois.
+Site vitrine pour artisans, commerçants et TPE de Caen. Dès 299 € TTC, payé une fois.
 Site + fiche Google optimisée : 999 € TTC. Site et nom de domaine à votre nom.
 Premier rendez-vous gratuit, chez vous ou autour d'un café à Caen. Devis clair sous 48 h.
 Audit gratuit de votre visibilité Google. Laissez vos coordonnées : rappel sous 24 h.
@@ -157,7 +157,7 @@ Site + fiche Google optimisée : 999 € TTC. Site et nom de domaine à votre no
 
 | Texte | Ligne 1 | URL |
 |---|---|---|
-| Création de site | Dès 499 € TTC, payé une fois | https://tsimpact.fr/services/creation-site-internet-caen |
+| Création de site | Dès 299 € TTC, payé une fois | https://tsimpact.fr/services/creation-site-internet-caen |
 | Fiche Google | Apparaître sur Google Maps | https://tsimpact.fr/services/fiche-google-referencement-local-caen |
 | Nos offres et prix | Des prix affichés, sans surprise | https://tsimpact.fr/#offres |
 | Réseaux sociaux | Dès 140 € TTC par mois | https://tsimpact.fr/services/gestion-reseaux-sociaux-caen |
