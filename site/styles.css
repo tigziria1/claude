@@ -645,3 +645,21 @@ svg { flex-shrink: 0; }
 .offre__lien:hover { color: var(--texte-corps); }
 .pilier__lien { color: inherit; text-underline-offset: 3px; }
 .section-contact-haut { border-top: 1px solid rgba(255, 255, 255, 0.12); }
+.hero__form { flex: 1 1 440px; align-self: center; }
+.hero__form .formulaire__titre { font-size: 24px; }
+.formulaire__intro { font-size: 15px; color: var(--texte-doux); margin-top: -8px; }
+.hero__form .champs > .champ { flex-basis: 150px; }
+.hero__form .formulaire { gap: 14px; }
+/* Écrans moyens et petits : le formulaire passe juste sous le titre. */
+@media (max-width: 1150px) {
+  .hero__grille { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 24px; padding-top: 48px; }
+  .hero__texte { display: contents; }
+  .hero .pastille { order: 1; }
+  .hero__titre { order: 2; }
+  .hero__form { order: 3; flex: none; align-self: flex-start; width: 100%; max-width: 640px; margin-bottom: 16px; }
+  .hero__intro { order: 4; }
+  .atouts { order: 5; }
+}
+@media (max-width: 560px) {
+  .hero__form { padding: 24px 20px; }
+}

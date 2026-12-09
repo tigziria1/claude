@@ -245,7 +245,7 @@ def tete(titre, description, canonical, og_type='website', jsonld=None):
 </nav>
 <div class="entete__actions">
 <a href="tel:+33613026045" class="lien-tel">{TEL_SVG}06 13 02 60 45</a>
-<a href="/#audit" class="btn btn--accent btn--petit">Audit gratuit</a>
+<a href="/#contact" class="btn btn--accent btn--petit">Être rappelé</a>
 </div>
 </div>
 </header>
@@ -261,7 +261,6 @@ PIED = '''
 </div>
 <nav class="pied__liens" aria-label="Liens du pied de page">
 <a href="/#offres">Offres et prix</a>
-<a href="/#audit">Audit gratuit</a>
 <a href="/articles/">Articles</a>
 <a href="/#contact">Contact</a>
 <a href="/mentions-legales">Mentions légales</a>
@@ -355,7 +354,7 @@ def page_article(a, autres):
 <p class="cta-article__titre" id="cta-{a['slug']}">Vous voulez savoir où vous en êtes ?</p>
 <p>Recevez votre audit de visibilité Google, offert et sans engagement : comment vos clients vous trouvent aujourd'hui, ce que font vos concurrents à Caen, et les trois actions à mener en premier.</p>
 <div class="boutons">
-<a href="/#audit" class="btn btn--marine btn--grand">Demander mon audit gratuit</a>
+<a href="/#contact" class="btn btn--marine btn--grand">Demander mon audit gratuit</a>
 <a href="tel:+33613026045" class="btn btn--contour-marine">Appeler le 06 13 02 60 45</a>
 </div>
 {lien_service(a)}
