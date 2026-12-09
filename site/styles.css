@@ -644,3 +644,4 @@ svg { flex-shrink: 0; }
 .offre__lien { font-size: 15px; font-weight: 600; color: var(--marine); text-underline-offset: 3px; }
 .offre__lien:hover { color: var(--texte-corps); }
 .pilier__lien { color: inherit; text-underline-offset: 3px; }
+.section-contact-haut { border-top: 1px solid rgba(255, 255, 255, 0.12); }
