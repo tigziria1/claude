@@ -8,7 +8,7 @@ Tous les textes respectent les limites de caractères de Google Ads : vous pouve
 1. **Une seule campagne « Réseau de Recherche »** : vos annonces apparaissent quand quelqu'un tape une recherche dans Google. Pas de Performance Max, pas de Display (bannières), qui dépensent vite pour peu de contacts.
 2. **Peu de mots-clés, très précis** : seulement des recherches de personnes qui veulent un site ou être visibles sur Google **à Caen**. On concentre le petit budget là où il y a de vrais clients.
 3. **Beaucoup de mots-clés exclus** : on bloque les recherches de gens qui veulent une formation, un emploi ou un site gratuit.
-4. **Uniquement les personnes qui se trouvent autour de Caen**, et seulement aux heures où vous pouvez répondre au téléphone.
+4. **Uniquement les personnes qui se trouvent autour de Caen**, tous les jours et à toute heure : vous répondez au téléphone même le soir.
 5. **Petit budget de test, puis on ajuste** : 5 à 10 € par jour pendant 3 à 4 semaines, puis on garde ce qui marche et on coupe le reste.
 
 > Soyons honnêtes : personne ne peut garantir un nombre de contacts. Ces réglages mettent toutes les chances de votre côté et évitent de gaspiller le budget.
@@ -26,7 +26,7 @@ Tous les textes respectent les limites de caractères de Google Ads : vous pouve
 | Langue | Français |
 | Budget | 5 à 10 € par jour, au choix |
 | Enchères | « Clics » → **Maximiser les clics**, avec un **plafond de CPC de 2 €** pour commencer (à ajuster d'après les estimations de Google) |
-| Calendrier | Lundi à samedi, 8 h à 19 h, à adapter à vos horaires |
+| Calendrier | Tous les jours, toute la journée (réglage par défaut : ne rien changer) |
 | Diffusion automatique de texte / AI Max / correspondance large | **Désactivés** |
 | Recommandations appliquées automatiquement | **Désactivées** (Paramètres du compte) |
 
@@ -151,7 +151,7 @@ Site + fiche Google optimisée : 999 € TTC. Site et nom de domaine à votre no
 
 ## Éléments à ajouter (« Composants »)
 
-**Appel** : 06 13 02 60 45, aux mêmes horaires que la campagne. C'est ce qui permet de compter les appels sans aucun cookie sur le site.
+**Appel** : 06 13 02 60 45, tous les jours, à toute heure. C'est ce qui permet de compter les appels sans aucun cookie sur le site.
 
 **Liens annexes** :
 
