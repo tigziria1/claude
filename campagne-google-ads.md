@@ -150,6 +150,25 @@ Payé une fois, site à votre nom. Laissez vos coordonnées, on vous rappelle vi
 
 ---
 
+## Où on en est (9 décembre 2026)
+
+Google a imposé une campagne **Performance Max** : elle s'affiche sur Google, mais aussi sur YouTube, Gmail et d'autres sites. Voici ce qui a été réglé :
+
+- [x] Objectif : **Leads par téléphone**. Google compte les appels venus de l'annonce, sans cookie sur le site.
+- [x] **Thèmes de recherche** (12) : création site internet caen, agence web caen, site internet caen, création site vitrine caen, site internet pas cher caen, agence site internet caen, création site web caen, webdesigner caen, faire un site internet caen, création de site internet caen, site vitrine pas cher, création site internet pas cher.
+- [x] Zone : **Caen, rayon 25 km** (à la place de « France »), en « Présence ».
+- [x] Titres, titres longs et descriptions : ceux de cette fiche.
+- [x] Images et logo : `outils/google-ads/ts-impact-carre.png`, `ts-impact-paysage.png`, `ts-impact-logo.png`.
+- [x] « Adaptation du texte » et « Extension de l'URL finale » : **désactivées**.
+- [x] Enchères : **Maximiser les conversions**, sans CPA cible.
+- [ ] Budget : **5 € par jour**, à vérifier sur le récapitulatif.
+- [ ] Date de fin : **10 jours après le lancement**, à vérifier.
+- [ ] Facturation : à remplir par vous (type de compte « Entreprise »).
+- [ ] Publier, puis ajouter les **mots-clés exclus** (Performance Max : Paramètres de la campagne → « Exclusions de marque / de mots-clés », sinon on cherchera ensemble).
+- [ ] Au bout de 3 à 4 jours : envoyer une capture des statistiques et des « Insights » (termes de recherche).
+
+**Rappel coût** : ce n'est pas un abonnement. Vous payez seulement ce qui est dépensé, prélevé le 1er du mois suivant. Pour arrêter : Campagnes → point vert → « Mettre en veille ».
+
 ## Juste après la publication : les mots-clés exclus
 
 Dans la campagne : **Mots-clés** → **Mots-clés à exclure** → **+** → au niveau de la **campagne**. Collez :
