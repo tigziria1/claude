@@ -663,3 +663,34 @@ svg { flex-shrink: 0; }
 @media (max-width: 560px) {
   .hero__form { padding: 24px 20px; }
 }
+
+/* =========================================================
+   Page de l'offre « Site internet à 299 € »
+   ========================================================= */
+.atouts--colonne { flex-direction: column; gap: 12px; }
+.atouts--colonne li { font-size: 17px; font-weight: 600; color: var(--blanc); }
+.garanties {
+  list-style: none; padding: 0; margin-top: 40px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;
+}
+.garantie {
+  background: var(--gris-fond); border-radius: 20px; padding: 28px;
+  display: flex; flex-direction: column; gap: 12px;
+}
+.garantie__icone {
+  width: 44px; height: 44px; border-radius: 12px; background: var(--accent); color: var(--marine);
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.garantie__titre { font-size: 22px; font-weight: 800; }
+.garantie__texte { font-size: 15px; line-height: 1.6; color: var(--texte-doux); }
+.offre-detail { display: flex; flex-direction: column; gap: 40px; }
+.offre-detail__cartes { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+.carte-blanche { flex: 1 1 380px; min-width: 0; background: var(--blanc); border-radius: 20px; padding: 32px; }
+.carte-blanche--note { display: flex; flex-direction: column; gap: 14px; }
+.carte-blanche--note p { font-size: 16px; line-height: 1.7; color: var(--texte-corps); }
+.carte-blanche__titre { font-size: 20px; font-weight: 800; }
+.liste-coches--grande { gap: 14px; }
+.liste-coches--grande li { font-size: 17px; }
+.fin-offre { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.fin-offre__texte { font-size: 18px; font-weight: 600; }
+.lien-offre { color: inherit; font-weight: 700; text-underline-offset: 3px; }

@@ -105,7 +105,7 @@ SERVICES = [
         'articles': ['prix-site-internet-caen', 'referencement-local-normandie', 'assistants-ia-entreprise-locale'],
         'faq': [
             ('Combien coûte la création d\'un site internet à Caen ?', 'Chez TS Impact, le site vitrine simple est à 299 € TTC et le Pack Visibilité locale, fiche Google comprise, à 999 € TTC. Payés une fois, sans abonnement, avec une garantie de 2 mois.'),
-            ('Combien de temps faut-il pour créer mon site ?', 'Votre site est en ligne 3 à 4 semaines après réception de vos contenus. Vous validez la maquette avant la construction, et rien n\'est mis en ligne sans votre accord.'),
+            ('Combien de temps faut-il pour créer mon site ?', 'Le site vitrine à 299 € est en ligne 48 h après réception de vos contenus ; un site sur mesure, 3 à 4 semaines. Vous validez la maquette avant la construction, et rien n\'est mis en ligne sans votre accord.'),
             ('Je n\'ai ni textes ni photos. C\'est grave ?', 'Non. On rédige les textes avec vous lors du premier rendez-vous, et on peut faire les photos sur place, à Caen.'),
             ('Le site m\'appartient-il vraiment ?', 'Oui. Le site, le nom de domaine et tous les accès sont à votre nom, et c\'est écrit dans le devis.'),
             ('Mon site sera-t-il visible sur Google tout de suite ?', 'Google met en général quelques jours à quelques semaines pour découvrir un nouveau site. Monter dans les résultats sur « votre métier + Caen » se construit ensuite sur plusieurs mois. Une fiche Google bien remplie accélère souvent la visibilité locale.'),
@@ -267,6 +267,7 @@ PIED = '''
 <a href="/confidentialite">Confidentialité</a>
 </nav>
 <nav class="pied__liens pied__services" aria-label="Nos services">
+<a href="/site-internet-299-euros">Site internet à 299 € TTC</a>
 <a href="/services/creation-site-internet-caen">Création de site internet à Caen</a>
 <a href="/services/fiche-google-referencement-local-caen">Fiche Google et référencement local</a>
 <a href="/services/gestion-reseaux-sociaux-caen">Gestion des réseaux sociaux</a>
@@ -530,6 +531,208 @@ def page_service(s):
 ''' + PIED
 
 
+# ---------------------------------------------------------------
+# Page de l'offre « Site internet à 299 € » (page d'arrivée des annonces)
+# ---------------------------------------------------------------
+OFFRE_SLUG = 'site-internet-299-euros'
+
+COCHE = '<span class="coche" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1B33" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></span>'
+
+OFFRE_GARANTIES = [
+    ('Sans frais cachés', 'Le prix affiché est le prix payé : 299 € TTC, une seule fois. Tout ce qui est compris est écrit noir sur blanc.'),
+    ('Sans abonnement', 'Aucun paiement mensuel chez TS Impact, aucun contrat de 24 mois. Vous payez votre site une fois, il est à vous.'),
+    ('Satisfait ou remboursé', 'Pendant 14 jours après la mise en ligne, si votre site ne vous convient pas, on vous rembourse les 299 € sur simple demande.'),
+    ('En ligne en 48 h', 'Votre site est en ligne 48 h après réception de vos contenus : textes, photos, logo.'),
+]
+
+OFFRE_COMPRIS = [
+    'Un site vitrine jusqu\'à 5 pages',
+    'Parfait sur mobile, tablette et ordinateur',
+    'Vos services, vos horaires, vos coordonnées',
+    'Un formulaire de contact et un bouton d\'appel',
+    'Les réglages de base pour Google : titres, descriptions, adresse',
+    'La mise en ligne et la prise en main expliquée',
+    'Le site à votre nom : il vous appartient',
+    'Une garantie technique de 2 mois après la mise en ligne',
+]
+
+OFFRE_FAQ = [
+    ('Y a-t-il des frais après les 299 € ?', 'Pas chez TS Impact : aucun abonnement, aucun frais de maintenance obligatoire. Les seuls frais éventuels sont ceux de votre nom de domaine et de votre hébergement, à votre nom et payés directement par vous. On vous indique leur coût avant de commencer, et il existe des hébergements gratuits pour un site vitrine.'),
+    ('Comment fonctionne le « satisfait ou remboursé » ?', 'Pendant les 14 jours qui suivent la mise en ligne, si votre site ne vous convient pas, vous nous le dites par téléphone ou par courrier, et on vous rembourse les 299 €.'),
+    ('Les 48 h, c\'est vraiment possible ?', 'Oui, pour un site vitrine jusqu\'à 5 pages. Le délai démarre quand on a reçu vos contenus : textes, photos et logo. Pas de textes ? On les rédige avec vous lors du premier échange, puis le compteur de 48 h démarre.'),
+    ('Pourquoi est-ce moins cher qu\'ailleurs ?', 'Un site vitrine de quelques pages n\'a pas besoin de coûter des milliers d\'euros. Avec TS Impact, vous avez un seul interlocuteur, sans intermédiaire, et pas d\'abonnement à rentabiliser : on vous fait un site simple, propre et efficace.'),
+    ('Le site m\'appartient-il vraiment ?', 'Oui. Le site, le nom de domaine et tous les accès sont à votre nom. Si un jour vous changez de prestataire, vous partez avec votre site.'),
+    ('Et si j\'ai besoin de plus de 5 pages ?', 'Dites-le-nous dans le formulaire : on en parle ensemble, et vous recevez un prix clair avant tout engagement.'),
+]
+
+
+def formulaire_offre():
+    return f'''<div id="contact" class="carte-form hero__form">
+<div id="offre-form">
+<form class="formulaire js-formulaire" data-merci="offre-merci" novalidate>
+<h2 class="formulaire__titre">Je veux mon site à 299 €</h2>
+<p class="formulaire__intro">On vous rappelle sous 24 h ouvrées. Sans engagement.</p>
+<input type="hidden" name="formulaire" value="Offre site internet à 299 €">
+<input type="checkbox" name="botcheck" class="piege" tabindex="-1" autocomplete="off">
+<div class="champs">
+<div class="champ"><label for="o-nom">Nom</label><input id="o-nom" name="nom" type="text" autocomplete="family-name" placeholder="Votre nom"></div>
+<div class="champ"><label for="o-prenom">Prénom</label><input id="o-prenom" name="prenom" type="text" autocomplete="given-name" placeholder="Votre prénom"></div>
+</div>
+<div class="champs">
+<div class="champ"><label for="o-tel">Téléphone</label><input id="o-tel" name="telephone" type="tel" autocomplete="tel" placeholder="06 00 00 00 00"></div>
+<div class="champ"><label for="o-email">E-mail</label><input id="o-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr"></div>
+</div>
+<div class="champ"><label for="o-metier">Métier</label><input id="o-metier" name="metier" type="text" placeholder="Plombier, fleuriste, kiné…"></div>
+<div class="champ"><label for="o-message">Votre message</label><textarea id="o-message" name="message" rows="3" placeholder="Votre activité, ce que vous attendez de votre site…"></textarea></div>
+<p class="form-erreur" role="alert"></p>
+<button type="submit" class="btn btn-envoi">Envoyer</button>
+<p class="form-mention">Vos coordonnées servent uniquement à vous recontacter au sujet de votre demande. <a href="/confidentialite">Confidentialité</a></p>
+</form>
+</div>
+<div id="offre-merci" hidden>
+<div class="merci">
+<span class="merci__icone" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1B33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></span>
+<p class="merci__titre" tabindex="-1">Merci, c'est noté !</p>
+<p class="merci__texte">On vous rappelle sous 24 h ouvrées pour lancer votre site.</p>
+</div>
+</div>
+</div>'''
+
+
+def page_offre():
+    url = f'{DOMAINE}/{OFFRE_SLUG}'
+    titre = 'Site internet à 299 € TTC à Caen, sans abonnement | TS Impact'
+    description = 'Votre site internet à 299 € TTC à Caen : sans frais cachés, sans abonnement, satisfait ou remboursé 14 jours, en ligne 48 h après réception de vos contenus.'
+    ariane = [('Accueil', '/'), ('Site internet à 299 €', f'/{OFFRE_SLUG}')]
+    jsonld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'Service',
+                '@id': url + '#service',
+                'name': 'Site internet à 299 € TTC',
+                'serviceType': 'Création de site internet',
+                'description': description,
+                'url': url,
+                'provider': {'@id': DOMAINE + '/#entreprise'},
+                'areaServed': [
+                    {'@type': 'City', 'name': 'Caen'},
+                    {'@type': 'AdministrativeArea', 'name': 'Calvados'},
+                    {'@type': 'AdministrativeArea', 'name': 'Normandie'},
+                ],
+                'offers': {
+                    '@type': 'Offer', 'url': url, 'price': 299, 'priceCurrency': 'EUR',
+                    'priceSpecification': {'@type': 'PriceSpecification', 'price': 299, 'priceCurrency': 'EUR', 'valueAddedTaxIncluded': True},
+                },
+            },
+            {
+                '@type': 'FAQPage',
+                '@id': url + '#faq',
+                'mainEntity': [
+                    {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}}
+                    for q, r in OFFRE_FAQ
+                ],
+            },
+            breadcrumb_ld(ariane),
+        ],
+    }
+    garanties = '\n'.join(
+        f'<li class="garantie"><span class="garantie__icone" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></span><h3 class="garantie__titre">{e(t)}</h3><p class="garantie__texte">{e(x)}</p></li>'
+        for t, x in OFFRE_GARANTIES
+    )
+    compris = '\n'.join(f'<li>{COCHE}<span>{e(x)}</span></li>' for x in OFFRE_COMPRIS)
+    faq = '\n'.join(
+        f'<div class="question">\n<h3 class="question__titre">{e(q)}</h3>\n<p class="question__reponse">{e(r)}</p>\n</div>'
+        for q, r in OFFRE_FAQ
+    )
+    atouts = ''.join(f'<li>{COCHE}{t}</li>' for t, _ in OFFRE_GARANTIES)
+    entete = tete(titre, description, url, 'website', jsonld).replace('href="/#contact" class="btn btn--accent btn--petit"', 'href="#contact" class="btn btn--accent btn--petit"')
+    return entete + f'''
+<main id="contenu">
+<section class="hero section-marine fonce" aria-labelledby="titre-offre">
+<div class="hero__grille">
+<div class="hero__texte">
+<p class="pastille"><span class="pastille__point" aria-hidden="true"></span>Offre TS Impact · Caen et Calvados</p>
+<h1 id="titre-offre" class="hero__titre">Votre site internet à <span class="jaune">299&nbsp;€&nbsp;TTC.</span> Point.</h1>
+<p class="hero__intro">Un site vitrine professionnel jusqu'à 5 pages, payé une seule fois. Pas d'abonnement, pas de frais cachés, et si vous n'êtes pas satisfait, vous êtes remboursé.</p>
+<ul class="atouts atouts--colonne">{atouts}</ul>
+</div>
+{formulaire_offre()}
+</div>
+</section>
+
+<section class="section-blanche" aria-labelledby="titre-garanties">
+<div class="conteneur">
+<div class="intro-section">
+<p class="surtitre">Nos 4 engagements</p>
+<h2 id="titre-garanties" class="titre-section">Ce que vous voyez est ce que vous payez.</h2>
+</div>
+<ul class="garanties">
+{garanties}
+</ul>
+</div>
+</section>
+
+<section class="section-grise" aria-labelledby="titre-compris">
+<div class="conteneur offre-detail">
+<div class="intro-section">
+<p class="surtitre">Ce qui est compris</p>
+<h2 id="titre-compris" class="titre-section">Tout ça pour 299&nbsp;€&nbsp;TTC, une seule fois.</h2>
+<p class="texte-section">Pas d'options à ajouter, pas de mauvaise surprise sur la facture.</p>
+</div>
+<div class="offre-detail__cartes">
+<div class="carte-blanche">
+<ul class="liste-coches liste-coches--grande">
+{compris}
+</ul>
+</div>
+<div class="carte-blanche carte-blanche--note">
+<h3 class="carte-blanche__titre">Ce qui n'est pas compris, en toute transparence</h3>
+<p>Votre <strong>nom de domaine</strong> (votre adresse, par exemple <em>votre-entreprise.fr</em>) et votre <strong>hébergement</strong> sont à votre nom et payés directement par vous, jamais par notre intermédiaire. On vous aide à les choisir et on vous indique leur coût <strong>avant de commencer</strong>. Il existe des hébergements gratuits pour un site vitrine.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section-blanche" aria-labelledby="titre-etapes">
+<div class="conteneur methode">
+<div class="intro-section">
+<p class="surtitre">Comment ça se passe</p>
+<h2 id="titre-etapes" class="titre-section">Votre site en ligne en 4 étapes simples.</h2>
+</div>
+<ol class="etapes">
+<li class="etape"><span class="etape__num">1</span><h3 class="etape__titre">On s'appelle</h3><p class="etape__texte">Vous remplissez le formulaire, on vous rappelle sous 24 h ouvrées pour comprendre votre activité.</p></li>
+<li class="etape"><span class="etape__num">2</span><h3 class="etape__titre">Vous envoyez vos contenus</h3><p class="etape__texte">Textes, photos, logo. Pas de textes ? On les rédige avec vous.</p></li>
+<li class="etape"><span class="etape__num">3</span><h3 class="etape__titre">En ligne en 48 h</h3><p class="etape__texte">Votre site est en ligne 48 h après réception de vos contenus, avec la prise en main expliquée.</p></li>
+<li class="etape"><span class="etape__num">4</span><h3 class="etape__titre">14 jours pour être sûr</h3><p class="etape__texte">Pas satisfait dans les 14 jours après la mise en ligne ? On vous rembourse les 299 €.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="section-grise" aria-labelledby="titre-faq-offre">
+<div class="conteneur faq">
+<h2 id="titre-faq-offre" class="titre-section">Vos questions, nos réponses franches.</h2>
+<div class="faq__grille">
+{faq}
+</div>
+</div>
+</section>
+
+<section class="section-accent" aria-labelledby="titre-fin-offre">
+<div class="conteneur conteneur--88 fin-offre">
+<h2 id="titre-fin-offre" class="titre-grand">Votre site à 299&nbsp;€, en ligne en 48&nbsp;h.</h2>
+<p class="fin-offre__texte">Sans frais cachés · Sans abonnement · Satisfait ou remboursé 14 jours</p>
+<div class="boutons">
+<a href="#contact" class="btn btn--marine btn--grand">Je veux mon site à 299 €</a>
+<a href="tel:+33613026045" class="btn btn--contour-marine">Appeler le 06 13 02 60 45</a>
+</div>
+</div>
+</section>
+</main>
+<script src="/script.js" defer></script>
+''' + PIED
+
+
 def page_liste():
     url = DOMAINE + '/articles/'
     titre = 'Conseils web à Caen et en Normandie | TS Impact'
@@ -601,6 +804,7 @@ def sitemap():
     urls = [('/', '2026-12-09'), ('/articles/', max(a['date'] for a in ARTICLES))]
     urls += [(f"/articles/{a['slug']}", a['date']) for a in ARTICLES]
     urls += [(f"/services/{s['slug']}", '2026-12-09') for s in SERVICES]
+    urls += [(f'/{OFFRE_SLUG}', '2026-12-09')]
     urls += [('/mentions-legales', '2026-12-08'), ('/confidentialite', '2026-12-08')]
     lignes = ''.join(f'  <url>\n    <loc>{DOMAINE}{u}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n' for u, d in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{lignes}</urlset>\n'
@@ -626,6 +830,7 @@ def main():
         raise SystemExit('Marqueurs ARTICLES introuvables dans site/index.html')
     accueil.write_text(motif.sub(lambda _: bloc_accueil(), contenu), encoding='utf-8')
 
+    (SITE / f'{OFFRE_SLUG}.html').write_text(page_offre(), encoding='utf-8')
     (SITE / 'sitemap.xml').write_text(sitemap(), encoding='utf-8')
     print(f'{len(ARTICLES)} articles et {len(SERVICES)} pages services générés.')
 
