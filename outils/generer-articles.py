@@ -96,16 +96,16 @@ SERVICES = [
         'slug': 'creation-site-internet-caen',
         'nom': 'Création de site internet',
         'titre': 'Création de site internet à Caen',
-        'titre_seo': 'Création de site internet à Caen dès 299 € | TS Impact',
-        'description': 'Création de site internet à Caen et dans le Calvados : site vitrine dès 299 € TTC, payé une fois, à votre nom, pensé pour être trouvé sur Google.',
+        'titre_seo': 'Création de site internet à Caen dès 399 € | TS Impact',
+        'description': 'Création de site internet à Caen et dans le Calvados : site vitrine dès 399 € TTC, payé une fois, à votre nom, pensé pour être trouvé sur Google.',
         'intro': 'Des sites vitrines clairs, rapides et pensés pour Google, pour les artisans, commerçants et TPE de Caen et du Calvados. Prix affichés, sans abonnement.',
-        'prix': 'Dès 299 € TTC, payé une fois',
-        'prix_ld': {'price': 299, 'minPrice': 299, 'priceCurrency': 'EUR', 'valueAddedTaxIncluded': True},
+        'prix': 'Dès 399 € TTC, payé une fois',
+        'prix_ld': {'price': 399, 'minPrice': 399, 'priceCurrency': 'EUR', 'valueAddedTaxIncluded': True},
         'type_service': 'Création de site internet',
         'articles': ['prix-site-internet-caen', 'referencement-local-normandie', 'assistants-ia-entreprise-locale'],
         'faq': [
-            ('Combien coûte la création d\'un site internet à Caen ?', 'Chez TS Impact, le site vitrine simple est à 299 € TTC et le Pack Visibilité locale, fiche Google comprise, à 999 € TTC. Payés une fois, sans abonnement, avec une garantie de 2 mois.'),
-            ('Combien de temps faut-il pour créer mon site ?', 'Le site vitrine à 299 € est en ligne 48 h après réception de vos contenus ; un site sur mesure, 3 à 4 semaines. Vous validez la maquette avant la construction, et rien n\'est mis en ligne sans votre accord.'),
+            ('Combien coûte la création d\'un site internet à Caen ?', 'Chez TS Impact, le site vitrine simple est à 399 € TTC et le Pack Visibilité locale, fiche Google comprise, à 999 € TTC. Payés une fois, sans abonnement, avec une garantie de 2 mois.'),
+            ('Combien de temps faut-il pour créer mon site ?', 'Le site vitrine à 399 € est en ligne 48 h après réception de vos contenus ; un site sur mesure, 3 à 4 semaines. Vous validez la maquette avant la construction, et rien n\'est mis en ligne sans votre accord.'),
             ('Je n\'ai ni textes ni photos. C\'est grave ?', 'Non. On rédige les textes avec vous lors du premier rendez-vous, et on peut faire les photos sur place, à Caen.'),
             ('Le site m\'appartient-il vraiment ?', 'Oui. Le site, le nom de domaine et tous les accès sont à votre nom, et c\'est écrit dans le devis.'),
             ('Mon site sera-t-il visible sur Google tout de suite ?', 'Google met en général quelques jours à quelques semaines pour découvrir un nouveau site. Monter dans les résultats sur « votre métier + Caen » se construit ensuite sur plusieurs mois. Une fiche Google bien remplie accélère souvent la visibilité locale.'),
@@ -268,7 +268,7 @@ PIED = '''
 <a href="/confidentialite">Confidentialité</a>
 </nav>
 <nav class="pied__liens pied__services" aria-label="Nos services">
-<a href="/site-internet-299-euros">Site internet à 299 € TTC</a>
+<a href="/site-internet-399-euros">Site internet à 399 € TTC</a>
 <a href="/services/creation-site-internet-caen">Création de site internet à Caen</a>
 <a href="/services/fiche-google-referencement-local-caen">Fiche Google et référencement local</a>
 <a href="/services/gestion-reseaux-sociaux-caen">Gestion des réseaux sociaux</a>
@@ -533,16 +533,16 @@ def page_service(s):
 
 
 # ---------------------------------------------------------------
-# Page de l'offre « Site internet à 299 € » (page d'arrivée des annonces)
+# Page de l'offre « Site internet à 399 € » (page d'arrivée des annonces)
 # ---------------------------------------------------------------
-OFFRE_SLUG = 'site-internet-299-euros'
+OFFRE_SLUG = 'site-internet-399-euros'
 
 COCHE = '<span class="coche" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0B1B33" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg></span>'
 
 OFFRE_GARANTIES = [
-    ('Sans frais cachés', 'Le prix affiché est le prix payé : 299 € TTC, une seule fois. Tout ce qui est compris est écrit noir sur blanc.'),
+    ('Sans frais cachés', 'Le prix affiché est le prix payé : 399 € TTC, une seule fois. Tout ce qui est compris est écrit noir sur blanc.'),
     ('Sans abonnement', 'Aucun paiement mensuel chez TS Impact, aucun contrat de 24 mois. Vous payez votre site une fois, il est à vous.'),
-    ('Satisfait ou remboursé', 'Pendant 14 jours après la mise en ligne, si votre site ne vous convient pas, on vous rembourse les 299 € sur simple demande.'),
+    ('Satisfait ou remboursé', 'Pendant 14 jours après la mise en ligne, si votre site ne vous convient pas, on vous rembourse les 399 € sur simple demande.'),
     ('En ligne en 48 h', 'Votre site est en ligne 48 h après réception de vos contenus : textes, photos, logo.'),
 ]
 
@@ -558,8 +558,8 @@ OFFRE_COMPRIS = [
 ]
 
 OFFRE_FAQ = [
-    ('Y a-t-il des frais après les 299 € ?', 'Pas chez TS Impact : aucun abonnement, aucun frais de maintenance obligatoire. Les seuls frais éventuels sont ceux de votre nom de domaine et de votre hébergement, à votre nom et payés directement par vous. On vous indique leur coût avant de commencer, et il existe des hébergements gratuits pour un site vitrine.'),
-    ('Comment fonctionne le « satisfait ou remboursé » ?', 'Pendant les 14 jours qui suivent la mise en ligne, si votre site ne vous convient pas, vous nous le dites par téléphone ou par courrier, et on vous rembourse les 299 €.'),
+    ('Y a-t-il des frais après les 399 € ?', 'Pas chez TS Impact : aucun abonnement, aucun frais de maintenance obligatoire. Les seuls frais éventuels sont ceux de votre nom de domaine et de votre hébergement, à votre nom et payés directement par vous. On vous indique leur coût avant de commencer, et il existe des hébergements gratuits pour un site vitrine.'),
+    ('Comment fonctionne le « satisfait ou remboursé » ?', 'Pendant les 14 jours qui suivent la mise en ligne, si votre site ne vous convient pas, vous nous le dites par téléphone ou par courrier, et on vous rembourse les 399 €.'),
     ('Les 48 h, c\'est vraiment possible ?', 'Oui, pour un site vitrine jusqu\'à 5 pages. Le délai démarre quand on a reçu vos contenus : textes, photos et logo. Pas de textes ? On les rédige avec vous lors du premier échange, puis le compteur de 48 h démarre.'),
     ('Pourquoi est-ce moins cher qu\'ailleurs ?', 'Un site vitrine de quelques pages n\'a pas besoin de coûter des milliers d\'euros. Avec TS Impact, vous avez un seul interlocuteur, sans intermédiaire, et pas d\'abonnement à rentabiliser : on vous fait un site simple, propre et efficace.'),
     ('Le site m\'appartient-il vraiment ?', 'Oui. Le site, le nom de domaine et tous les accès sont à votre nom. Si un jour vous changez de prestataire, vous partez avec votre site.'),
@@ -571,9 +571,9 @@ def formulaire_offre():
     return f'''<div id="contact" class="carte-form hero__form">
 <div id="offre-form">
 <form class="formulaire js-formulaire" data-merci="offre-merci" novalidate>
-<h2 class="formulaire__titre">Je veux mon site à 299 €</h2>
+<h2 class="formulaire__titre">Je veux mon site à 399 €</h2>
 <p class="formulaire__intro">On vous rappelle sous 24 h ouvrées. Sans engagement.</p>
-<input type="hidden" name="formulaire" value="Offre site internet à 299 €">
+<input type="hidden" name="formulaire" value="Offre site internet à 399 €">
 <input type="checkbox" name="botcheck" class="piege" tabindex="-1" autocomplete="off">
 <div class="champs">
 <div class="champ"><label for="o-nom">Nom</label><input id="o-nom" name="nom" type="text" autocomplete="family-name" placeholder="Votre nom"></div>
@@ -602,16 +602,16 @@ def formulaire_offre():
 
 def page_offre():
     url = f'{DOMAINE}/{OFFRE_SLUG}'
-    titre = 'Site internet à 299 € TTC à Caen, sans abonnement | TS Impact'
-    description = 'Votre site internet à 299 € TTC à Caen : sans frais cachés, sans abonnement, satisfait ou remboursé 14 jours, en ligne 48 h après réception de vos contenus.'
-    ariane = [('Accueil', '/'), ('Site internet à 299 €', f'/{OFFRE_SLUG}')]
+    titre = 'Site internet à 399 € TTC à Caen, sans abonnement | TS Impact'
+    description = 'Votre site internet à 399 € TTC à Caen : sans frais cachés, sans abonnement, satisfait ou remboursé 14 jours, en ligne 48 h après réception de vos contenus.'
+    ariane = [('Accueil', '/'), ('Site internet à 399 €', f'/{OFFRE_SLUG}')]
     jsonld = {
         '@context': 'https://schema.org',
         '@graph': [
             {
                 '@type': 'Service',
                 '@id': url + '#service',
-                'name': 'Site internet à 299 € TTC',
+                'name': 'Site internet à 399 € TTC',
                 'serviceType': 'Création de site internet',
                 'description': description,
                 'url': url,
@@ -622,8 +622,8 @@ def page_offre():
                     {'@type': 'AdministrativeArea', 'name': 'Normandie'},
                 ],
                 'offers': {
-                    '@type': 'Offer', 'url': url, 'price': 299, 'priceCurrency': 'EUR',
-                    'priceSpecification': {'@type': 'PriceSpecification', 'price': 299, 'priceCurrency': 'EUR', 'valueAddedTaxIncluded': True},
+                    '@type': 'Offer', 'url': url, 'price': 399, 'priceCurrency': 'EUR',
+                    'priceSpecification': {'@type': 'PriceSpecification', 'price': 399, 'priceCurrency': 'EUR', 'valueAddedTaxIncluded': True},
                 },
             },
             {
@@ -654,7 +654,7 @@ def page_offre():
 <div class="hero__grille">
 <div class="hero__texte">
 <p class="pastille"><span class="pastille__point" aria-hidden="true"></span>Offre TS Impact · Caen et Calvados</p>
-<h1 id="titre-offre" class="hero__titre">Votre site internet à <span class="jaune">299&nbsp;€&nbsp;TTC.</span> Point.</h1>
+<h1 id="titre-offre" class="hero__titre">Votre site internet à <span class="jaune">399&nbsp;€&nbsp;TTC.</span> Point.</h1>
 <p class="hero__intro">Un site vitrine professionnel jusqu'à 5 pages, payé une seule fois. Pas d'abonnement, pas de frais cachés, et si vous n'êtes pas satisfait, vous êtes remboursé.</p>
 <ul class="atouts atouts--colonne">{atouts}</ul>
 </div>
@@ -678,7 +678,7 @@ def page_offre():
 <div class="conteneur offre-detail">
 <div class="intro-section">
 <p class="surtitre">Ce qui est compris</p>
-<h2 id="titre-compris" class="titre-section">Tout ça pour 299&nbsp;€&nbsp;TTC, une seule fois.</h2>
+<h2 id="titre-compris" class="titre-section">Tout ça pour 399&nbsp;€&nbsp;TTC, une seule fois.</h2>
 <p class="texte-section">Pas d'options à ajouter, pas de mauvaise surprise sur la facture.</p>
 </div>
 <div class="offre-detail__cartes">
@@ -705,7 +705,7 @@ def page_offre():
 <li class="etape"><span class="etape__num">1</span><h3 class="etape__titre">On s'appelle</h3><p class="etape__texte">Vous remplissez le formulaire, on vous rappelle sous 24 h ouvrées pour comprendre votre activité.</p></li>
 <li class="etape"><span class="etape__num">2</span><h3 class="etape__titre">Vous envoyez vos contenus</h3><p class="etape__texte">Textes, photos, logo. Pas de textes ? On les rédige avec vous.</p></li>
 <li class="etape"><span class="etape__num">3</span><h3 class="etape__titre">En ligne en 48 h</h3><p class="etape__texte">Votre site est en ligne 48 h après réception de vos contenus, avec la prise en main expliquée.</p></li>
-<li class="etape"><span class="etape__num">4</span><h3 class="etape__titre">14 jours pour être sûr</h3><p class="etape__texte">Pas satisfait dans les 14 jours après la mise en ligne ? On vous rembourse les 299 €.</p></li>
+<li class="etape"><span class="etape__num">4</span><h3 class="etape__titre">14 jours pour être sûr</h3><p class="etape__texte">Pas satisfait dans les 14 jours après la mise en ligne ? On vous rembourse les 399 €.</p></li>
 </ol>
 </div>
 </section>
@@ -721,10 +721,10 @@ def page_offre():
 
 <section class="section-accent" aria-labelledby="titre-fin-offre">
 <div class="conteneur conteneur--88 fin-offre">
-<h2 id="titre-fin-offre" class="titre-grand">Votre site à 299&nbsp;€, en ligne en 48&nbsp;h.</h2>
+<h2 id="titre-fin-offre" class="titre-grand">Votre site à 399&nbsp;€, en ligne en 48&nbsp;h.</h2>
 <p class="fin-offre__texte">Sans frais cachés · Sans abonnement · Satisfait ou remboursé 14 jours</p>
 <div class="boutons">
-<a href="#contact" class="btn btn--marine btn--grand">Je veux mon site à 299 €</a>
+<a href="#contact" class="btn btn--marine btn--grand">Je veux mon site à 399 €</a>
 <a href="tel:+33613026045" class="btn btn--contour-marine">Appeler le 06 13 02 60 45</a>
 </div>
 </div>

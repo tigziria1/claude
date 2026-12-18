@@ -1,4 +1,4 @@
-# Campagne Google Ads de TS Impact : test « Site internet à 299 € »
+# Campagne Google Ads de TS Impact : test « Site internet à 399 € »
 
 Ce document n'est pas publié sur le site : c'est votre fiche de travail.
 Tous les textes respectent les limites de caractères de Google Ads : copiez-collez-les tels quels.
@@ -7,12 +7,12 @@ Tous les textes respectent les limites de caractères de Google Ads : copiez-col
 
 | | |
 |---|---|
-| Offre promue | **Site internet à 299 € TTC** : sans frais cachés, sans abonnement, satisfait ou remboursé 14 jours, en ligne en 48 h |
+| Offre promue | **Site internet à 399 € TTC** : sans frais cachés, sans abonnement, satisfait ou remboursé 14 jours, en ligne en 48 h |
 | Qui voit l'annonce | Les personnes **autour de Caen (25 km)** qui tapent sur Google une recherche du type « création site internet Caen » |
 | Quand | Tous les jours, à toute heure |
 | Budget | **5 € par jour** |
 | Durée | **10 jours**, avec une date de fin : environ **50 € maximum** |
-| Page d'arrivée | https://tsimpact.fr/site-internet-299-euros |
+| Page d'arrivée | https://tsimpact.fr/site-internet-399-euros |
 
 > Personne ne peut garantir un nombre de contacts. Ces réglages évitent surtout de payer pour des gens qui ne seront jamais clients.
 
@@ -32,19 +32,19 @@ Tous les textes respectent les limites de caractères de Google Ads : copiez-col
 
 **Description de l'établissement** :
 ```
-Agence web à Caen. Site internet à 299 € TTC pour les artisans, commerçants et TPE : jusqu'à 5 pages, sans frais cachés, sans abonnement, satisfait ou remboursé 14 jours, en ligne 48 h après réception des contenus.
+Agence web à Caen. Site internet à 399 € TTC pour les artisans, commerçants et TPE : jusqu'à 5 pages, sans frais cachés, sans abonnement, satisfait ou remboursé 14 jours, en ligne 48 h après réception des contenus.
 ```
 
 **Produits ou services** (un par un, avec « Ajouter ») :
 ```
-Site internet à 299 €
+Site internet à 399 €
 Création de site internet
 Site vitrine
 ```
 
 **Destination de l'annonce** :
 ```
-https://tsimpact.fr/site-internet-299-euros
+https://tsimpact.fr/site-internet-399-euros
 ```
 
 ## Écran 2 : objectif et type
@@ -54,7 +54,7 @@ https://tsimpact.fr/site-internet-299-euros
 - Résultats : **Appels téléphoniques** (06 13 02 60 45) et **Visites sur le site**
 - Nom de la campagne :
 ```
-Test – Caen – Site à 299 €
+Test – Caen – Site à 399 €
 ```
 
 ## Écran 3 : enchères
@@ -101,12 +101,12 @@ Collez cette liste **avec les guillemets et les crochets** :
 
 **URL finale** :
 ```
-https://tsimpact.fr/site-internet-299-euros
+https://tsimpact.fr/site-internet-399-euros
 ```
 
 **Titres** (un par case, 15 au total) :
 ```
-Site internet à 299 € TTC
+Site internet à 399 € TTC
 Sans frais cachés
 Sans abonnement
 Satisfait ou remboursé
@@ -122,11 +122,11 @@ Artisans, commerces et TPE
 Site pro, parfait sur mobile
 Créez votre site à Caen
 ```
-Épinglez « Site internet à 299 € TTC » en **position 1**.
+Épinglez « Site internet à 399 € TTC » en **position 1**.
 
 **Descriptions** (4) :
 ```
-Site vitrine jusqu'à 5 pages à 299 € TTC. Sans frais cachés, sans abonnement.
+Site vitrine jusqu'à 5 pages à 399 € TTC. Sans frais cachés, sans abonnement.
 Satisfait ou remboursé 14 jours. En ligne 48 h après réception de vos contenus.
 Agence web à Caen pour artisans, commerçants et TPE. Rappel sous 24 h ouvrées.
 Payé une fois, site à votre nom. Laissez vos coordonnées, on vous rappelle vite.
@@ -135,7 +135,7 @@ Payé une fois, site à votre nom. Laissez vos coordonnées, on vous rappelle vi
 **Composants** :
 
 - **Appel** : `06 13 02 60 45`
-- **Liens annexes** : n'en ajoutez pas pour ce test. On garde le client concentré sur l'offre à 299 €.
+- **Liens annexes** : n'en ajoutez pas pour ce test. On garde le client concentré sur l'offre à 399 €.
 - **Accroches** : `Sans frais cachés` · `Sans abonnement` · `Satisfait ou remboursé` · `En ligne en 48 h` · `Site à votre nom` · `Jusqu'à 5 pages`
 
 ## Écran 7 : budget
